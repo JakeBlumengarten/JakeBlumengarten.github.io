@@ -614,6 +614,372 @@ pre {
 }
 
 // -----------------------------------------------------------------------------
+// Typewriter tagline
+// -----------------------------------------------------------------------------
+
+.typewriter-tagline {
+  font-family: 'Inter Tight', 'Inter', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--gator-blue);
+  margin-top: -0.25em;
+  margin-bottom: 1.25em;
+  letter-spacing: -0.01em;
+  min-height: 1.6em;
+
+  .dark & {
+    color: #6b8fff;
+  }
+}
+
+.typewriter-text {
+  border-right: none;
+}
+
+.typewriter-cursor {
+  display: inline-block;
+  color: var(--gator-orange);
+  animation: blink 0.8s step-end infinite;
+  font-weight: 300;
+  margin-left: 1px;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+// -----------------------------------------------------------------------------
+// Stats banner
+// -----------------------------------------------------------------------------
+
+.stats-banner {
+  display: flex;
+  gap: 0;
+  margin: 1.75em 0 2em;
+  border: 1px solid var(--global-border-color);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 33, 165, 0.06);
+}
+
+.stat-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25em 0.75em;
+  text-align: center;
+  border-right: 1px solid var(--global-border-color);
+  background: var(--global-bg-color);
+  transition: background 0.2s ease;
+
+  &:last-child {
+    border-right: none;
+  }
+
+  &:hover {
+    background: var(--gator-blue-light);
+
+    .dark & {
+      background: rgba(107,143,255,0.08);
+    }
+  }
+}
+
+.stat-number {
+  font-family: 'Inter Tight', 'Inter', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--gator-blue);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin-bottom: 0.3em;
+
+  .dark & {
+    color: #6b8fff;
+  }
+}
+
+.stat-label {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--global-text-color-light);
+  line-height: 1.3;
+}
+
+@media (max-width: 600px) {
+  .stats-banner {
+    flex-wrap: wrap;
+
+    .stat-item {
+      flex: 1 1 50%;
+      border-bottom: 1px solid var(--global-border-color);
+
+      &:nth-child(1), &:nth-child(2) {
+        border-bottom: 1px solid var(--global-border-color);
+      }
+
+      &:nth-child(2) {
+        border-right: none;
+      }
+
+      &:nth-child(3) {
+        border-bottom: none;
+      }
+    }
+  }
+}
+
+// -----------------------------------------------------------------------------
+// Skills badge grid
+// -----------------------------------------------------------------------------
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin: 0.75em 0 1.5em;
+}
+
+.skill-badge {
+  display: inline-block;
+  padding: 0.35em 0.85em;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  cursor: default;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  }
+
+  &--primary {
+    background: var(--gator-blue);
+    color: #ffffff;
+  }
+
+  &--secondary {
+    background: var(--gator-blue-light);
+    color: var(--gator-blue);
+    border: 1px solid rgba(0,33,165,0.15);
+
+    .dark & {
+      background: rgba(107,143,255,0.12);
+      color: #6b8fff;
+      border-color: rgba(107,143,255,0.2);
+    }
+  }
+}
+
+// -----------------------------------------------------------------------------
+// Timeline (resume page)
+// -----------------------------------------------------------------------------
+
+.timeline {
+  position: relative;
+  margin: 1.5em 0 2em;
+  padding-left: 2em;
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: 0.55em;
+    top: 0.5em;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--gator-blue), var(--global-border-color));
+    border-radius: 2px;
+  }
+}
+
+.timeline__item {
+  position: relative;
+  margin-bottom: 2.25em;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.timeline__marker {
+  position: absolute;
+  left: -1.6em;
+  top: 0.25em;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--gator-blue);
+  border: 2px solid var(--global-bg-color);
+  box-shadow: 0 0 0 2px var(--gator-blue);
+  z-index: 1;
+
+  &--secondary {
+    background: var(--gator-orange);
+    box-shadow: 0 0 0 2px var(--gator-orange);
+  }
+}
+
+.timeline__content {
+  background: var(--global-bg-color);
+  border: 1px solid var(--global-border-color);
+  border-radius: 10px;
+  padding: 1.1em 1.3em;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 16px rgba(0,33,165,0.08);
+    border-color: var(--gator-blue);
+  }
+}
+
+.timeline__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1em;
+  margin-bottom: 0.75em;
+  flex-wrap: wrap;
+}
+
+.timeline__title {
+  display: block;
+  font-family: 'Inter Tight', 'Inter', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--global-text-color);
+  letter-spacing: -0.01em;
+}
+
+.timeline__org {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--gator-blue);
+  font-weight: 600;
+  margin-top: 0.15em;
+
+  .dark & {
+    color: #6b8fff;
+  }
+}
+
+.timeline__date {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--global-text-color-light);
+  white-space: nowrap;
+  background: var(--gator-blue-light);
+  padding: 0.25em 0.65em;
+  border-radius: 999px;
+  margin-top: 0.1em;
+
+  .dark & {
+    background: rgba(107,143,255,0.12);
+    color: #6b8fff;
+  }
+}
+
+.timeline__bullets {
+  margin: 0;
+  padding-left: 1.2em;
+  list-style: none;
+
+  li {
+    position: relative;
+    font-size: 0.85rem;
+    line-height: 1.65;
+    color: var(--global-text-color);
+    margin-bottom: 0.5em;
+    padding-left: 0.1em;
+
+    &::before {
+      content: '▸';
+      position: absolute;
+      left: -1.1em;
+      color: var(--gator-orange);
+      font-size: 0.7rem;
+      top: 0.2em;
+    }
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+// -----------------------------------------------------------------------------
+// Status badge in sidebar
+// -----------------------------------------------------------------------------
+
+.author__status {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--global-text-color-light);
+  margin: 0 0 8px;
+  text-transform: uppercase;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.5);
+  animation: pulse-green 2s ease-in-out infinite;
+  flex-shrink: 0;
+}
+
+@keyframes pulse-green {
+  0%   { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.5); }
+  70%  { box-shadow: 0 0 0 6px rgba(34, 197, 94, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+}
+
+// -----------------------------------------------------------------------------
+// Resume download button in sidebar
+// -----------------------------------------------------------------------------
+
+.btn--resume {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-top: 0.75em;
+  margin-bottom: 0.5em;
+  padding: 0.5em 1em;
+  background: var(--gator-blue);
+  color: #ffffff !important;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-radius: 6px;
+  text-decoration: none !important;
+  transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+
+  &:hover {
+    background: var(--gator-orange) !important;
+    color: #ffffff !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(250, 70, 22, 0.3);
+    text-decoration: none !important;
+  }
+}
+
+// -----------------------------------------------------------------------------
 // Responsive tweaks
 // -----------------------------------------------------------------------------
 

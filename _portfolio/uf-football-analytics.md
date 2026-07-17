@@ -31,6 +31,12 @@ Weekly automated opponent advance reports translating play-by-play data into:
 
 Machine learning models (PyTorch, Keras) for route concept recognition and route prediction analysis, providing additional quantitative signal for opponent scouting.
 
+### Analytics Grading — Sample Output
+
+Player grades are computed from tracking data across multiple performance dimensions. The chart below shows an example closing grade visualization — measuring a safety's acceleration, closing speed, and distance to receiver from the receiver's route break through pass arrival.
+
+![S Closing Grade example — tracking data visualization](/images/analytics_grade_example.png)
+
 ## Tech Stack
 
 Python · Streamlit · Azure · SQL · Google Sheets · PyTorch · Keras · pandas
