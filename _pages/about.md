@@ -5,10 +5,7 @@ excerpt: "About me"
 author_profile: true
 ---
 
-<div class="about-hero">
-  <p class="about-hero__headline">Building data systems that help football teams <strong>win</strong>.</p>
-  <p class="about-hero__sub">UF Football · MA Economics · University of Florida</p>
-</div>
+<p class="about-context">Data Analyst · UF Football &nbsp;·&nbsp; MA Economics, University of Florida</p>
 
 <p class="typewriter-tagline">
   <span class="typewriter-text" data-phrases='["Sports Analytics", "Econometric Modeling", "Machine Learning", "Player Evaluation", "Transfer Portal Analysis"]'></span><span class="typewriter-cursor">|</span>

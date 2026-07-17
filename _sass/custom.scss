@@ -1287,39 +1287,17 @@ pre {
 }
 
 // -----------------------------------------------------------------------------
-// About page hero
+// About page context line
 // -----------------------------------------------------------------------------
 
-.about-hero {
-  margin-bottom: 1.25em;
-  padding: 1.4em 1.6em;
-  background: linear-gradient(135deg, var(--gator-blue) 0%, #0a1f8f 100%);
-  border-radius: 12px;
-  color: #ffffff;
-
-  &__headline {
-    font-family: 'Inter Tight', 'Inter', sans-serif;
-    font-size: 1.35rem;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    margin: 0 0 0.4em;
-    color: #ffffff;
-    line-height: 1.3;
-
-    strong {
-      color: var(--gator-orange);
-      font-weight: 800;
-    }
-  }
-
-  &__sub {
-    font-size: 0.8rem;
-    font-weight: 500;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: rgba(255,255,255,0.65);
-    margin: 0;
-  }
+.about-context {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--global-text-color-light);
+  margin-top: -0.5em;
+  margin-bottom: 0.75em;
 }
 
 // -----------------------------------------------------------------------------
