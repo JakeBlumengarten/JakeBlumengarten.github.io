@@ -18,11 +18,13 @@ University of Florida (Graduating May 2027)
 University of Florida (May 2026)
 
 ### Professional Experience
-* **Florida Football Data Analyst Intern** 
+* **Florida Football Data Analyst Intern**
 May 2026 – Present
-  * Utilize football data analysis, statistical methods, and player tracking for roster construction and game prep.
-  * Partner with scouts and coaching staff to inject quantitative analytics into player evaluations.
-  * Build pipeline processes tracking portal evaluation trends and player acquisition success profiles.
+  * Built an end-to-end automated transfer portal pipeline delivering live-updated, multi-source enriched player profiles to personnel staff throughout portal days.
+  * Developed and deployed an interactive player scouting dashboard on Azure, providing coaching and scouting staff real-time access to player evaluation data, snap counts, and roster analytics.
+  * Automated weekly opponent advance reports — translating play-by-play data into coverage tendency tables, personnel usage breakdowns, and run/pass split analysis for coaching staff.
+  * Engineered ML models for route concept and route prediction analysis using PyTorch and Keras.
+  * Partner with scouts and coaching staff to translate quantitative analysis into actionable roster construction decisions.
 * **Equipment Manager for UF Football Team** 
 May 2024 – Dec 2025
   * Maintained systematic quality-control routines and equipment oversight for 200+ athletes and coaches across 24 high-pressure game weeks.

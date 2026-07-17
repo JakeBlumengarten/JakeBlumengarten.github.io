@@ -1,0 +1,38 @@
+// Gators Blue/Orange Palette Overrides
+
+:root {
+  --link-color: #0021A5;
+  --masthead-link-color: #fff;
+}
+
+.masthead {
+  background-color: #0021A5;
+}
+
+.masthead__menu-item a:hover,
+.greedy-nav a:hover {
+  color: #FA4616;
+}
+
+a {
+  color: #0021A5;
+}
+
+a:hover {
+  color: #FA4616;
+}
+
+.btn--primary {
+  background-color: #FA4616;
+  border-color: #FA4616;
+}
+
+@media (prefers-color-scheme: dark) {
+  a {
+    color: #6B8FFF;
+  }
+
+  a:hover {
+    color: #FA4616;
+  }
+}
