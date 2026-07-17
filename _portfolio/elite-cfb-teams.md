@@ -3,6 +3,7 @@ title: "Identifying Elite College Football Teams Statistically"
 excerpt: "Regression modeling project analyzing whether elite college football teams can be identified using season-level performance metrics."
 collection: portfolio
 date: 2025-12-04
+portfolio_tags: [R, Regression, Prediction, CFB]
 header:
   teaser: /images/predwins.png
 ---

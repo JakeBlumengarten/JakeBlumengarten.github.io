@@ -3,6 +3,7 @@ title: "Superstore Sales & Profitability Dashboard"
 excerpt: "Tableau dashboard analyzing sales, profit, order volume, and shipping performance to identify operational inefficiencies."
 collection: portfolio
 date: 2026-01-01
+portfolio_tags: [Tableau, Data Viz, Business Analytics]
 header:
   teaser: /images/Sales.png
 ---

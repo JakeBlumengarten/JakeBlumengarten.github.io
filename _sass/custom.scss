@@ -614,6 +614,299 @@ pre {
 }
 
 // -----------------------------------------------------------------------------
+// Portfolio feed — numbered vertical spine layout
+// -----------------------------------------------------------------------------
+
+.pf-feed {
+  position: relative;
+  padding-left: 3.5em;
+  margin-top: 1.5em;
+
+  // Gradient spine — thicker and more decorative than the resume timeline
+  &::before {
+    content: '';
+    position: absolute;
+    left: 1.15em;
+    top: 1.5em;
+    bottom: 1.5em;
+    width: 3px;
+    background: linear-gradient(
+      to bottom,
+      var(--gator-blue) 0%,
+      var(--gator-orange) 50%,
+      var(--gator-blue) 100%
+    );
+    border-radius: 3px;
+    opacity: 0.35;
+  }
+}
+
+.pf-item {
+  position: relative;
+  margin-bottom: 2.5em;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  // Highlighted ring around marker for featured item
+  &--featured .pf-marker {
+    background: var(--gator-blue);
+    box-shadow: 0 0 0 3px var(--global-bg-color), 0 0 0 5px var(--gator-orange);
+
+    .pf-number {
+      color: #ffffff;
+    }
+  }
+}
+
+// Large numbered circle marker — distinct from the small dots on the resume
+.pf-marker {
+  position: absolute;
+  left: -2.65em;
+  top: 1.25em;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--global-bg-color);
+  border: 2px solid var(--gator-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+
+  .pf-item:hover & {
+    background: var(--gator-blue);
+    box-shadow: 0 0 0 4px rgba(0, 33, 165, 0.12);
+
+    .pf-number {
+      color: #ffffff;
+    }
+  }
+}
+
+.pf-number {
+  font-family: 'Inter Tight', 'Inter', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: var(--gator-blue);
+  letter-spacing: -0.02em;
+  transition: color 0.2s ease;
+
+  .dark & {
+    color: #6b8fff;
+  }
+}
+
+// Horizontal card — image left, content right
+.pf-card {
+  display: flex;
+  gap: 0;
+  border: 1px solid var(--global-border-color);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--global-bg-color);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 8px 28px rgba(0, 33, 165, 0.1);
+    border-color: var(--gator-blue);
+    transform: translateY(-2px);
+  }
+
+  .pf-item--featured & {
+    border-color: rgba(0, 33, 165, 0.3);
+    box-shadow: 0 4px 20px rgba(0, 33, 165, 0.08);
+
+    &:hover {
+      box-shadow: 0 10px 36px rgba(0, 33, 165, 0.15);
+    }
+  }
+}
+
+.pf-card__image-wrap {
+  position: relative;
+  flex-shrink: 0;
+  width: 220px;
+  overflow: hidden;
+  display: block;
+  background: var(--gator-blue-light);
+
+  @media (max-width: 680px) {
+    width: 100%;
+    height: 160px;
+  }
+}
+
+.pf-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.3s ease;
+
+  .pf-card:hover & {
+    transform: scale(1.04);
+  }
+}
+
+.pf-featured-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: var(--gator-orange);
+  color: #ffffff;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.25em 0.65em;
+  border-radius: 999px;
+}
+
+.pf-card__body {
+  flex: 1;
+  padding: 1.25em 1.4em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4em;
+  min-width: 0;
+}
+
+.pf-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75em;
+  flex-wrap: wrap;
+}
+
+.pf-date {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--global-text-color-light);
+}
+
+.pf-featured-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--gator-orange);
+  letter-spacing: 0.02em;
+}
+
+.pf-title {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+  margin: 0;
+  border: none;
+  padding: 0;
+
+  a {
+    color: var(--global-text-color);
+    text-decoration: none;
+    transition: color 0.15s ease;
+
+    &:hover {
+      color: var(--gator-blue);
+    }
+  }
+
+  // Override the h2 border from page__content
+  .archive & {
+    border-bottom: none;
+    color: var(--global-text-color);
+  }
+}
+
+.pf-excerpt {
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--global-text-color-light);
+  margin: 0;
+}
+
+.pf-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35em;
+  margin-top: 0.25em;
+}
+
+.pf-tag {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 0.2em 0.6em;
+  border-radius: 999px;
+  background: var(--gator-blue-light);
+  color: var(--gator-blue);
+  border: 1px solid rgba(0, 33, 165, 0.12);
+
+  .dark & {
+    background: rgba(107,143,255,0.1);
+    color: #6b8fff;
+    border-color: rgba(107,143,255,0.2);
+  }
+}
+
+.pf-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  margin-top: auto;
+  padding-top: 0.5em;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--gator-blue);
+  text-decoration: none;
+  letter-spacing: 0.01em;
+  transition: color 0.15s ease, gap 0.15s ease;
+
+  .dark & {
+    color: #6b8fff;
+  }
+
+  &:hover {
+    color: var(--gator-orange);
+    gap: 0.55em;
+    text-decoration: none;
+  }
+}
+
+.pf-cta__arrow {
+  transition: transform 0.15s ease;
+
+  .pf-cta:hover & {
+    transform: translateX(3px);
+  }
+}
+
+@media (max-width: 680px) {
+  .pf-feed {
+    padding-left: 2.75em;
+  }
+
+  .pf-card {
+    flex-direction: column;
+  }
+
+  .pf-marker {
+    width: 28px;
+    height: 28px;
+    left: -2.25em;
+    top: 1em;
+  }
+
+  .pf-number {
+    font-size: 0.6rem;
+  }
+}
+
+// -----------------------------------------------------------------------------
 // Typewriter tagline
 // -----------------------------------------------------------------------------
 

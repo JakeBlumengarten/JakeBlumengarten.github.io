@@ -3,6 +3,7 @@ title: "NFL Scouting & Player Evaluation Dashboard"
 excerpt: "Interactive Shiny application designed to provide analytical insights for player evaluation and roster construction."
 collection: portfolio
 date: 2026-01-27
+portfolio_tags: [R, Shiny, Data Viz, Player Evaluation]
 header:
   teaser: /images/NFL_dashboard.png
 ---

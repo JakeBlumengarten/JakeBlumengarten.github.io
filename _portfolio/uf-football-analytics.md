@@ -2,6 +2,8 @@
 title: "UF Football Analytics Platform"
 excerpt: "End-to-end analytics system supporting transfer portal evaluation and opponent preparation for UF Football's personnel and strategy departments."
 date: 2026-05-01
+featured: true
+portfolio_tags: [Python, Streamlit, Azure, PyTorch, Keras, SQL, ML]
 header:
   teaser: /images/gators.png
 collection: portfolio

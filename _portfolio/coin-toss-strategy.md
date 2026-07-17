@@ -2,6 +2,7 @@
 title: "Coin Toss Strategy in College Football"
 excerpt: "Statistical modeling project evaluating the strategic decision of whether to receive the opening kickoff."
 date: 2025-06-12
+portfolio_tags: [R, Logistic Regression, Shiny, CFB]
 collection: portfolio
 header:
   teaser: images/cointoss.png

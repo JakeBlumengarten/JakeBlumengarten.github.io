@@ -3,6 +3,7 @@ title: "Evaluating the Impact of Dual-Threat Quarterbacks on College Football Pe
 excerpt: "Analyzed how quarterback mobility provides independent value beyond traditional passing statistics and team strength."
 collection: portfolio
 date: 2026-01-01
+portfolio_tags: [R, Econometrics, Regression, CFB]
 header:
   teaser: /images/dualthreat.png
 ---

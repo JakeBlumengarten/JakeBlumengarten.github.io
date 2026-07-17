@@ -3,6 +3,7 @@ title: "College Football Total Wins Prediction Model"
 excerpt: "Engineered a season-level linear regression model using historical CFB data to identify elite tier teams statistically."
 collection: portfolio
 date: 2025-12-12
+portfolio_tags: [R, LASSO, Linear Regression, CFB]
 header:
   teaser: /images/winsmodel.png
 ---
