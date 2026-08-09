@@ -8,8 +8,6 @@
 #      Markdown formatted page while the second is generated using JSON.
 # main links
 main:
-  - title: "About"
-    url: /
   - title: "Portfolio"
     url: /portfolio/
   - title: "Classwork"
