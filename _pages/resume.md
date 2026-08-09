@@ -7,6 +7,10 @@ redirect_from:
   - /cv
 ---
 
+<a href="/files/jake_blumengarten_resume.pdf" class="btn btn--primary" style="margin-bottom: 25px;" target="_blank">
+  <i class="fas fa-file-pdf"></i> Download Resume as PDF
+</a>
+
 <h3 style="display: flex; align-items: center; gap: 15px;">
   Education
   <img src="/images/gators.png" alt="Florida Gators Logo" width="70">
