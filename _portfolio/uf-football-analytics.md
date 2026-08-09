@@ -54,7 +54,7 @@ Python · Streamlit · Azure · SQL · Google Sheets API · PyTorch · Keras · 
 
 ## Documentation & Methodology Papers
 
-- [Analytics Grades Documentation (2025)](/files/analytics_grades_documentation_2025.pdf) — Methodology behind player tracking grading systems.
+- [Analytics Grades V1.0 Documentation](/files/analytics_grades_v1.0_docs.pdf) — Comprehensive guide outlining the objective 30-to-100 player grading system, including opponent adjustment (SRS-style), Bayesian shrinkage for small samples, and position-specific rubrics built from tracking data (Zelus IDM & Telemetry).
 - [Route Concept Model Documentation](/files/routes_concept_model_documentation.pdf) — Design and architecture of the ML route concept models.
 - [Forty Times Correlation Analysis](/files/forty_times_correlation.pdf) — Study correlating combine metrics with on-field velocity.
 
