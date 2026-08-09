@@ -32,8 +32,8 @@ University of Florida (May 2026)
         <span class="timeline__date">May 2026 – Present</span>
       </div>
       <ul class="timeline__bullets">
-        <li>**Advanced Player Tracking & Telemetry**: Modeled defender reaction times and closing acceleration from telemetry data, and implemented Voronoi-based spatial modeling to evaluate offensive line run-blocking "areas of influence" and win rates.</li>
-        <li>**Secondary Impact & Player Grading**: Engineered a custom scoring system to quantify the field-range effectiveness and coverage footprint of defensive secondaries, maintaining a database of detailed player grades.</li>
+        <li>**Advanced Player Tracking & Telemetry**: Implemented Voronoi-based spatial modeling to evaluate offensive line run-blocking "areas of influence" and win rates, and built R&D prototypes to measure safety reaction times and closing speeds from raw tracking telemetry.</li>
+        <li>**Florida Deployed Player Grading System**: Co-engineered the official 30-to-100 player grading system for Florida Football, integrating Zelus IDM tracking data and Teamworks metrics with SRS-style schedule adjustments and Bayesian shrinkage.</li>
         <li>**Opponent Advance & Film Review Integration**: Automated weekly opponent advance reports (YPP, success rates, defensive packages) and developed an integrated film review tool allowing coaching staff to dynamically filter tables and watch plays directly associated with data.</li>
         <li>**Formation-Based Concept Analysis**: Designed multi-layered visualizations mapping pass concept frequency and effectiveness (Yards per Target) against specific offensive formations and defensive coverages.</li>
         <li>**Transfer Portal & Personnel Analytics**: Constructed a predictive tracking system to monitor potential athlete portal entry using eligibility status and historical trends, alongside automated roster-normalization tools to ensure database integrity.</li>

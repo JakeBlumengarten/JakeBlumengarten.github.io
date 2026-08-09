@@ -26,14 +26,14 @@ An end-to-end analytics system built to support UF Football's personnel and stra
 
 ---
 
-## 3. Advanced Player Tracking & Telemetry Modeling
+## 3. Advanced Player Tracking & Deployed Grading Systems
 
-* **Positional Grading & Impact Systems:** Engineered a custom scoring system utilizing large-scale tracking data to quantify the field-range effectiveness and coverage footprint of defensive secondaries.
+* **Florida Deployed Player Grading System:** Co-engineered the official 30-to-100 grading system used by Florida Football staff to evaluate FBS prospects and roster performance. The system automatically ingests Zelus IDM tracking data (80%) and Teamworks telemetry metrics (20%), applying SRS-style schedule adjustments and Bayesian shrinkage to resolve sample-size volatility.
 * **Spatial Run-Blocking Analysis:** Implemented Voronoi-based spatial modeling to evaluate offensive line performance, measuring each lineman's "area of influence" and win rates during run-blocking assignments.
-* **Player Tracking & Reaction Modeling:** Sourced and processed telemetry data to model defender reaction times and closing acceleration, providing objective metrics for elite-level recruit and prospect evaluation.
+* **High-Complexity Tracking Prototypes (R&D):** Sourced and processed telemetry data to model defender reaction times and closing acceleration. Built high-complexity prototypes to measure safety reactions from snap to movement initiation and closing velocity from the receiver's route break.
 
-### Analytics Grading & Tracking Examples
-Below is an example of safety closing grades generated from tracking data—measuring reaction times, closing acceleration, and distance to target from the route break to pass arrival.
+### Telemetry Modeling Prototype (R&D Example)
+Below is an R&D prototype of a safety closing grade tracking visualization. While not deployed in the final weekly database, it illustrates how raw telemetry data was modeled to measure reaction times, closing acceleration, and distance to target from the route break to pass arrival.
 
 ![S Closing Grade example — tracking data visualization](/images/analytics_grade_example.png)
 
