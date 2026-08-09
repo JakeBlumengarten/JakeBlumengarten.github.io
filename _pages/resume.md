@@ -32,11 +32,11 @@ University of Florida (May 2026)
         <span class="timeline__date">May 2026 – Present</span>
       </div>
       <ul class="timeline__bullets">
-        <li>Built an end-to-end automated transfer portal pipeline delivering live-updated, multi-source enriched player profiles to personnel staff throughout portal days</li>
-        <li>Developed and deployed an interactive player scouting dashboard on Azure, providing coaching and scouting staff real-time access to player evaluation data, snap counts, and roster analytics</li>
-        <li>Automated weekly opponent advance reports — translating play-by-play data into coverage tendency tables, personnel usage breakdowns, and run/pass split analysis for coaching staff</li>
-        <li>Engineered ML models for route concept and route prediction analysis using PyTorch and Keras</li>
-        <li>Partner with scouts and coaching staff to translate quantitative analysis into actionable roster construction decisions</li>
+        <li>**Advanced Player Tracking & Telemetry**: Modeled defender reaction times and closing acceleration from telemetry data, and implemented Voronoi-based spatial modeling to evaluate offensive line run-blocking "areas of influence" and win rates.</li>
+        <li>**Secondary Impact & Player Grading**: Engineered a custom scoring system to quantify the field-range effectiveness and coverage footprint of defensive secondaries, maintaining a database of detailed player grades.</li>
+        <li>**Opponent Advance & Film Review Integration**: Automated weekly opponent advance reports (YPP, success rates, defensive packages) and developed an integrated film review tool allowing coaching staff to dynamically filter tables and watch plays directly associated with data.</li>
+        <li>**Formation-Based Concept Analysis**: Designed multi-layered visualizations mapping pass concept frequency and effectiveness (Yards per Target) against specific offensive formations and defensive coverages.</li>
+        <li>**Transfer Portal & Personnel Analytics**: Constructed a predictive tracking system to monitor potential athlete portal entry using eligibility status and historical trends, alongside automated roster-normalization tools to ensure database integrity.</li>
       </ul>
     </div>
   </div>

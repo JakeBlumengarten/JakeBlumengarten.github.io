@@ -13,7 +13,7 @@ author_profile: true
 
 I am a data analyst at UF Football completing my Master of Arts in Economics at the University of Florida, specializing in econometrics and sports analytics.
 
-My unique perspective comes from blending hands-on football operations experience with advanced statistical modeling. I bridge the gap between complex data and actionable strategy — whether building automated scouting pipelines, developing ML models for route analysis, or translating play-by-play data into coverage tendency reports for coaching staff.
+My unique perspective comes from blending hands-on football operations experience with advanced statistical modeling. I bridge the gap between complex data and actionable strategy — whether engineering player tracking models (Voronoi run-blocking, secondary coverage footprints), building integrated database & film-review tools, or automating opponent advance reports for coaching staff.
 
 <div class="stats-banner">
   <div class="stat-item">
