@@ -54,9 +54,11 @@ Python · Streamlit · Azure · SQL · Google Sheets API · PyTorch · Keras · 
 
 ## Documentation & Methodology Papers
 
-- [Analytics Grades V1.0 Documentation](/files/analytics_grades_v1.0_docs.pdf) — Comprehensive guide outlining the objective 30-to-100 player grading system, including opponent adjustment (SRS-style), Bayesian shrinkage for small samples, and position-specific rubrics built from tracking data (Zelus IDM & Telemetry).
 - [Route Concept Model Documentation](/files/routes_concept_model_documentation.pdf) — Design and architecture of the ML route concept models.
-- [Forty Times Correlation Analysis](/files/forty_times_correlation.pdf) — Study correlating combine metrics with on-field velocity.
+- **Analytics Grades V1.0** — Comprehensive objective 30-to-100 player grading system, including opponent adjustment (SRS-style), Bayesian shrinkage for small samples, and position-specific rubrics built from tracking data (Zelus IDM & Telemetry).
+  - *Skills & Methodologies:* Bayesian shrinkage, SRS-style opponent/schedule adjustments, sports telemetry & tracking data integration (Zelus IDM & Teamworks), multi-factor rubric design, min-max normalization, SQL, Python (pandas, NumPy).
+- **Forty Times Correlation Analysis** — Study correlating combine metrics with on-field velocity.
+  - *Skills & Methodologies:* Linear regression & Pearson correlation analysis, exploratory data analysis (EDA), combine athletic testing vs. on-field GPS tracking validation, position-specific stratification (DB/WR), Python & R.
 
 ## Interactive Visualizations & Demos
 
