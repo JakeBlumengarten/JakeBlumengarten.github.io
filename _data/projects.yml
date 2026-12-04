@@ -42,11 +42,16 @@
   featured: true
   tags: [PowerPoint, Data Analytics]
   image: /images/gators.png
-  links: []
+  links:
+    - label: "Charting Methodology"
+      url: /files/oz_cutback_methodology.pdf
+      icon: external
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
     - Authored 13 comprehensive 29-page opponent advance scouting reports covering every 2026 opponent, featuring statistical tables, coaching staff profiles, and targeted game-plan recommendations to exploit opponent weaknesses.
+
+    The reports are built on custom charting definitions rather than off-the-shelf stats. One such definition is published below: the Outside Zone Cutback Window isolates true outside-zone runs, freezes the play at the moment the back reads the defense, and measures the backside window the front seven leaves open.
 
 - id: uf-weekly-scouting-dashboard
   title: "Weekly Opponent Scouting Dashboard"
