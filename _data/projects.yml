@@ -76,7 +76,7 @@
   date: 2026-10-05
   featured: true
   tags: [Python, ML, LSTM]
-  image: /images/gators.png
+  image: /images/routes_high_confidence.gif
   links: []
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
@@ -85,8 +85,14 @@
 
     ## Pieces of This Project
 
-    - **Receiver route classification** — the LSTM model itself (demo on file: high-confidence route predictions GIF).
-    - **Route-concept model** — grouping classified routes into coaching concepts (demo on file: concepts-by-type GIF).
+    - **Receiver route classification** — the LSTM model itself.
+
+    ![High-confidence route predictions](/images/routes_high_confidence.gif)
+
+    - **Route-concept model** — grouping classified routes into coaching concepts.
+
+    ![Classified routes grouped by concept](/images/concepts_by_type.gif)
+
     - **Route Explorer** — interactive tool for browsing classified routes.
 
     ## Documentation
