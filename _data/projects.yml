@@ -106,16 +106,16 @@
   date: 2026-10-03
   featured: false
   tags: [Python, Data Analytics]
-  image: /images/dl_ol_similarity_demo.png
+  image: /images/ol_dl_similarity_demo.png
   links: []
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
     - Created matchup and player evaluation tools, including OL vs. DL similarity scores, to support weekly opponent preparation.
 
-    ![DL/OL similarity comps — Georgia State vs Georgia Southern, 2025](/images/dl_ol_similarity_demo.png)
+    ![OL/DL similarity comps — Oregon State vs Washington State, 2025](/images/ol_dl_similarity_demo.png)
 
-    *Demonstration build on a neutral matchup (Georgia State vs Georgia Southern, 2025). The engine scores each defender against the blockers he is assigned to face, then finds the closest comparable player he has already played, with the component-level reasons they match or differ.*
+    *Demonstration build on a neutral matchup (Oregon State vs Washington State, 2025). Washington State's entire defensive front arrived by transfer, so Oregon State had faced none of them. For each blocker the engine finds the closest comparable defender he has played — here pulling matches from Texas Tech, Wake Forest and Appalachian State — and states the component-level reasons they match or differ.*
 
     ## Documentation
 
