@@ -122,10 +122,6 @@
 
     *Demonstration build on a neutral matchup (Oregon State vs Washington State, 2025). Washington State's entire defensive front arrived by transfer, so Oregon State had faced none of them. For each blocker the engine finds the closest comparable defender he has played — here pulling matches from Texas Tech, Wake Forest and Appalachian State — and states the component-level reasons they match or differ.*
 
-    ## Documentation
-
-    - [Outside Zone Cutback Window Methodology](/files/oz_cutback_methodology.pdf) — how the run-fit evaluation tool scores backside-gap integrity on outside zone runs.
-
 - id: uf-player-grading-partnership
   title: "Player Grading & Evaluation"
   excerpt: "Partnered with coaches and personnel staff on player grading and evaluation while delivering rapid ad-hoc reporting."
