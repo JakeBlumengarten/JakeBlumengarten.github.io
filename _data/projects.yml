@@ -73,6 +73,10 @@
 
     ![Computer-vision player overlays on game film](/images/cv_player_overlays.gif)
 
+    - **Data coverage & QA tooling** — tracking tables that confirm each week's play-by-play, tracking, blocking, and charting data has fully landed before the dashboard runs.
+
+    ![Weekly data coverage and readiness tracker](/images/dashboard_data_coverage.png)
+
 - id: uf-lstm-route-model
   title: "LSTM Route Classification Model"
   excerpt: "Developed an LSTM sequence model to classify receiver routes and impute missing or inconsistent route labels for scouting and film analysis."
@@ -142,6 +146,12 @@
     - **OL/DL matchup** — the similarity-score tool itself (demos on file: component-notes and similarity graphics from the Kentucky matchup).
     - **WR/CB matchup graphics** — equivalent matchup visuals for the secondary (demos on file: offense/defense matchup graphics from the Texas matchup).
 
+    ![Offensive line technique numbering reference](/images/ol_gap_technique_numbering.png)
+
+    ## Documentation
+
+    - [Outside Zone Cutback Window Methodology](/files/oz_cutback_methodology.pdf) — how the run-fit evaluation tool scores backside-gap integrity on outside zone runs.
+
 - id: uf-player-grading-partnership
   title: "Player Grading & Evaluation"
   excerpt: "Partnered with coaches and personnel staff on player grading and evaluation while delivering rapid ad-hoc reporting."
@@ -165,6 +175,20 @@
     - **Position analytics grades** — the objective grading system itself.
     - **Scout watch-list generation** — surfaces players to watch based on grades and production.
     - **Interactive lineup + player profiles** — browsable profiles tied to the grades.
+
+    ![Individual player grade profile](/images/player_grade_profile.gif)
+
+    ![Closing-speed grade methodology for defensive backs](/images/s_closing_grade_methodology.png)
+
+    ## Methodology
+
+    - Pull every relevant play for a position's rubric skills (tracking-model outputs, plus secondary stats where tracking has gaps) and average each down to one number per player.
+    - Apply a schedule-strength adjustment so production stats are discounted by conference tier, while athletic measurables and size stay untouched.
+    - Scale each skill to 0–100, multiply by its position-specific rubric weight, and sum to build the core grade.
+    - Layer in size and penalty discipline, shrink small samples toward average, then rescale the board so the top player scores 100.
+
+    [Full Methodology Documentation](https://docs.google.com/document/d/102NGhTxcTPPDhcZOXMqSForArr-3-1AKHfdVZJoMmN0/edit)
+    [40-Yard Dash / Track-Time Correlation Study](/files/forty_times_correlation.pdf) — supporting research on using track times to project combine speed for DBs and WRs.
 
 - id: nfl-scouting-dashboard
   title: "NFL Scouting & Player Evaluation Dashboard"
