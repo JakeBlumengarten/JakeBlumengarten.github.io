@@ -1,3 +1,0 @@
----
-project: uf-intern-recruiting
----

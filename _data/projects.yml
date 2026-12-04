@@ -119,19 +119,6 @@
 
     - Partnered with coaches and personnel staff on player grading and evaluation while delivering rapid ad-hoc reporting.
 
-- id: uf-intern-recruiting
-  title: "Intern Candidate Evaluation"
-  excerpt: "Participated in candidate evaluation and screening for Spring 2027 intern applicants."
-  date: 2026-10-01
-  featured: false
-  tags: [Recruiting]
-  image: /images/gators.png
-  links: []
-  body: |
-    Florida Football Data Analyst Intern · UF Football · Fall 2026
-
-    - Participated in candidate evaluation and screening for Spring 2027 intern applicants.
-
 - id: nfl-scouting-dashboard
   title: "NFL Scouting & Player Evaluation Dashboard"
   excerpt: "Interactive Shiny application providing analytical insights for player evaluation and roster construction."
