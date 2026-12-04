@@ -87,7 +87,11 @@
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
-    - Developed an LSTM sequence model to classify receiver routes and impute missing or inconsistent route labels for scouting and film analysis.
+    - Developed an LSTM sequence model that classifies receiver routes from tracking data, reading each receiver's movement frame by frame rather than applying hand-written rules.
+    - Used it to impute missing and inconsistent route labels, so a season of charting is complete and comparable instead of patchy where the manual data ran out.
+    - Every prediction carries a confidence score, so uncertain calls can be routed back for human review rather than entering the data silently.
+    - Rolled individual routes up into concepts, which is the level an opposing passing game is actually scouted and game-planned at.
+    - Documented the design and architecture so the people relying on the labels can check how the model behaves.
 
     ![High-confidence route predictions](/images/routes_high_confidence.gif)
 
@@ -131,6 +135,10 @@
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
     - Created matchup and player evaluation tools, including OL vs. DL similarity scores, to support weekly opponent preparation.
+    - The similarity engine answers a question coaches actually ask: this defender is new to us, so who that we have already played does he resemble?
+    - Scores each blocker against the defender he is assigned to face on component skills, then searches everyone he has previously faced for the closest match.
+    - Returns the reasoning rather than just a number - which components line up, which do not, and how the comparable player actually performed in that matchup.
+    - Marks a defender the blocker has already faced directly, so a comparable is only offered where one is genuinely needed.
 
     ![OL/DL similarity comps — Oregon State vs Washington State, 2025](/images/ol_dl_similarity_demo.png)
 
@@ -153,7 +161,7 @@
 
     - Partnered with coaches and personnel staff on player grading and evaluation, and delivered rapid ad-hoc reporting on request during the season.
     - Built position-specific grading rubrics, so each position is scored on the skills that actually decide play at it rather than one generic formula.
-    - Grades are computed from player-tracking data across FBS, putting every player at a position on a comparable 0-100 scale.
+    - Grades are computed from player-tracking data across FBS and FCS, putting every player at a position on a comparable 0-100 scale.
     - Output feeds downstream scouting tools, including a scout watch-list and an interactive lineup view.
     - Every grade is traceable back to the inputs that produced it, with the rubric and weights documented for the staff who use it.
 
