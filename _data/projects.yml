@@ -41,17 +41,12 @@
   date: 2026-10-07
   featured: true
   tags: [PowerPoint, Data Analytics]
-  image: /images/gators.png
+  image: /images/opponent_advance_tables_blitz.png
   links: []
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
     - Authored 13 comprehensive 29-page opponent advance scouting reports covering every 2026 opponent, featuring statistical tables, coaching staff profiles, and targeted game-plan recommendations to exploit opponent weaknesses.
-
-    ## Pieces of This Project
-
-    - **Opponent scouting dashboard** — the live dashboard behind the weekly reports.
-    - **Advance tables** — statistical tables pulled into each opponent report (demos on file: Kentucky offense/defense advance tables).
 
     ![Blitz tendency advance tables](/images/opponent_advance_tables_blitz.png)
 
@@ -61,21 +56,14 @@
   date: 2026-10-06
   featured: true
   tags: [Python, SQL, Data Viz]
-  image: /images/gators.png
+  image: /images/cv_player_overlays.gif
   links: []
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
     - Built and maintained a weekly opponent scouting dashboard tracking team tendencies, situational success rates, and movement-based metrics for game planning.
 
-    ## Pieces of This Project
-
-    - **Weekly scouting hub** — the automation that assembles the dashboard each week.
-    - **Computer-vision player overlays** — overlaying tracked player positions directly on game film.
-
     ![Computer-vision player overlays on game film](/images/cv_player_overlays.gif)
-
-    - **Data coverage & QA tooling** — tracking tables that confirm each week's play-by-play, tracking, blocking, and charting data has fully landed before the dashboard runs.
 
     ![Weekly data coverage and readiness tracker](/images/dashboard_data_coverage.png)
 
@@ -92,17 +80,9 @@
 
     - Developed an LSTM sequence model to classify receiver routes and impute missing or inconsistent route labels for scouting and film analysis.
 
-    ## Pieces of This Project
-
-    - **Receiver route classification** — the LSTM model itself.
-
     ![High-confidence route predictions](/images/routes_high_confidence.gif)
 
-    - **Route-concept model** — grouping classified routes into coaching concepts.
-
     ![Classified routes grouped by concept](/images/concepts_by_type.gif)
-
-    - **Route Explorer** — interactive tool for browsing classified routes.
 
     ## Documentation
 
@@ -114,7 +94,7 @@
   date: 2026-10-04
   featured: true
   tags: [Python, SQL, Data Viz]
-  image: /images/gators.png
+  image: /images/personnel_board_roster.gif
   links:
     - label: "View Code"
       url: "https://github.com/jdhaddock22/GatorsFBAnalytics/blob/main/dashboard/README.md"
@@ -124,11 +104,7 @@
 
     - Collaborated with analysts to build a personnel scouting dashboard covering over 10,000 FBS and FCS players with eligibility status, production stats, athleticism metrics, and player evaluation grades.
 
-    ## Pieces of This Project
-
-    - **Eligibility + roster-history system** — tracks player eligibility and roster history over time.
-    - **Analytics database + refresh pipeline** — the backing database and its automated refresh.
-    - **Agency data + ID recovery** — reconciling agency data with internal player IDs.
+    ![Personnel board — saved roster view](/images/personnel_board_roster.gif)
 
 - id: uf-matchup-evaluation-tools
   title: "Matchup & Player Evaluation Tools"
@@ -136,19 +112,16 @@
   date: 2026-10-03
   featured: false
   tags: [Python, Data Analytics]
-  image: /images/gators.png
+  image: /images/ol_dl_similarity_georgia_state.png
   links: []
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
     - Created matchup and player evaluation tools, including OL vs. DL similarity scores, to support weekly opponent preparation.
 
-    ## Pieces of This Project
+    ![OL vs. DL similarity comps for a Georgia State game plan](/images/ol_dl_similarity_georgia_state.png)
 
-    - **OL/DL matchup** — the similarity-score tool itself (demos on file: component-notes and similarity graphics from the Kentucky matchup).
-    - **WR/CB matchup graphics** — equivalent matchup visuals for the secondary (demos on file: offense/defense matchup graphics from the Texas matchup).
-
-    ![Offensive line technique numbering reference](/images/ol_gap_technique_numbering.png)
+    ![DL vs. OL similarity comps for a Georgia State game plan](/images/dl_ol_similarity_georgia_state.png)
 
     ## Documentation
 
@@ -160,7 +133,7 @@
   date: 2026-10-02
   featured: false
   tags: [Data Analytics]
-  image: /images/gators.png
+  image: /images/player_grade_profile.gif
   links:
     - label: "View Code"
       url: "https://github.com/jdhaddock22/GatorsFBAnalytics/blob/main/analytics_grades/README.md"
@@ -168,19 +141,9 @@
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
-    ![Player grading example — tracking data visualization](/images/analytics_grade_example.png)
-
     - Partnered with coaches and personnel staff on player grading and evaluation while delivering rapid ad-hoc reporting.
 
-    ## Pieces of This Project
-
-    - **Position analytics grades** — the objective grading system itself.
-    - **Scout watch-list generation** — surfaces players to watch based on grades and production.
-    - **Interactive lineup + player profiles** — browsable profiles tied to the grades.
-
     ![Individual player grade profile](/images/player_grade_profile.gif)
-
-    ![Closing-speed grade methodology for defensive backs](/images/s_closing_grade_methodology.png)
 
     ![Opponent lineup with analytics grades applied](/images/opponent_lineup_grades.png)
 
@@ -192,7 +155,6 @@
     - Layer in size and penalty discipline, shrink small samples toward average, then rescale the board so the top player scores 100.
 
     [Full Methodology Documentation](https://docs.google.com/document/d/102NGhTxcTPPDhcZOXMqSForArr-3-1AKHfdVZJoMmN0/edit)
-    [40-Yard Dash / Track-Time Correlation Study](/files/forty_times_correlation.pdf) — supporting research on using track times to project combine speed for DBs and WRs.
 
 - id: nfl-scouting-dashboard
   title: "NFL Scouting & Player Evaluation Dashboard"
