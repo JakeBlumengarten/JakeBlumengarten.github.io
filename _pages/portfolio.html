@@ -16,7 +16,7 @@ author_profile: true
     <div class="pf-item{% if post.featured %} pf-item--featured{% endif %}">
 
       <div class="pf-marker">
-        <span class="pf-number">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+        <span class="pf-number">{{ post.date | date: "%b %Y" }}</span>
       </div>
 
       <div class="pf-card">

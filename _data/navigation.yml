@@ -10,7 +10,3 @@
 main:
   - title: "Portfolio"
     url: /portfolio/
-  - title: "Resume"
-    url: /resume/
-  - title: "Contact"
-    url: /#contact
