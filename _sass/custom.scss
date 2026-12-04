@@ -1479,12 +1479,12 @@ pre {
     &:hover { background: #0d1117; }
   }
 
-  &--app {
+  &--external {
     background: var(--gator-blue);
     &:hover { background: var(--gator-blue-dark); }
   }
 
-  &--report {
+  &--chart {
     background: var(--gator-orange);
     &:hover { background: var(--gator-orange-dark); }
   }
