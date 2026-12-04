@@ -143,7 +143,7 @@
   date_label: "Fall 26"
   featured: false
   tags: [Data Analytics]
-  image: /images/gators.png
+  image: /images/grade_distribution.png
   links:
     - label: "View Code"
       url: "https://github.com/jdhaddock22/GatorsFBAnalytics/blob/main/analytics_grades/README.md"
@@ -156,6 +156,10 @@
     - Grades are computed from player-tracking data across FBS, putting every player at a position on a comparable 0-100 scale.
     - Output feeds downstream scouting tools, including a scout watch-list and an interactive lineup view.
     - Every grade is traceable back to the inputs that produced it, with the rubric and weights documented for the staff who use it.
+
+    ![Distribution of analytics grades across all ten position boards](/images/grade_distribution.png)
+
+    *Every position is graded on its own rubric, then rescaled onto a common 0-100 board, which is why the distributions line up. Position codes and counts only - no team or player is identified.*
 
     ## Methodology
 
