@@ -41,14 +41,12 @@
   date: 2026-10-07
   featured: true
   tags: [PowerPoint, Data Analytics]
-  image: /images/opponent_advance_tables_blitz.png
+  image: /images/gators.png
   links: []
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
     - Authored 13 comprehensive 29-page opponent advance scouting reports covering every 2026 opponent, featuring statistical tables, coaching staff profiles, and targeted game-plan recommendations to exploit opponent weaknesses.
-
-    ![Blitz tendency advance tables](/images/opponent_advance_tables_blitz.png)
 
 - id: uf-weekly-scouting-dashboard
   title: "Weekly Opponent Scouting Dashboard"
@@ -64,8 +62,6 @@
     - Built and maintained a weekly opponent scouting dashboard tracking team tendencies, situational success rates, and movement-based metrics for game planning.
 
     ![Computer-vision player overlays on game film](/images/cv_player_overlays.gif)
-
-    ![Weekly data coverage and readiness tracker](/images/dashboard_data_coverage.png)
 
 - id: uf-lstm-route-model
   title: "LSTM Route Classification Model"
@@ -94,7 +90,7 @@
   date: 2026-10-04
   featured: true
   tags: [Python, SQL, Data Viz]
-  image: /images/personnel_board_roster.gif
+  image: /images/gators.png
   links:
     - label: "View Code"
       url: "https://github.com/jdhaddock22/GatorsFBAnalytics/blob/main/dashboard/README.md"
@@ -103,8 +99,6 @@
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
     - Collaborated with analysts to build a personnel scouting dashboard covering over 10,000 FBS and FCS players with eligibility status, production stats, athleticism metrics, and player evaluation grades.
-
-    ![Personnel board — saved roster view](/images/personnel_board_roster.gif)
 
 - id: uf-matchup-evaluation-tools
   title: "Matchup & Player Evaluation Tools"
@@ -129,7 +123,7 @@
   date: 2026-10-02
   featured: false
   tags: [Data Analytics]
-  image: /images/player_grade_profile.gif
+  image: /images/gators.png
   links:
     - label: "View Code"
       url: "https://github.com/jdhaddock22/GatorsFBAnalytics/blob/main/analytics_grades/README.md"
@@ -138,10 +132,6 @@
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
     - Partnered with coaches and personnel staff on player grading and evaluation while delivering rapid ad-hoc reporting.
-
-    ![Individual player grade profile](/images/player_grade_profile.gif)
-
-    ![Opponent lineup with analytics grades applied](/images/opponent_lineup_grades.png)
 
     ## Methodology
 
