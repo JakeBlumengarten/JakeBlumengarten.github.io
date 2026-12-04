@@ -46,6 +46,8 @@
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
+    - Authored 13 comprehensive 29-page opponent advance scouting reports covering every 2026 opponent, featuring statistical tables, coaching staff profiles, and targeted game-plan recommendations to exploit opponent weaknesses.
+
 - id: uf-weekly-scouting-dashboard
   title: "Weekly Opponent Scouting Dashboard"
   excerpt: "Built and maintained a weekly opponent scouting dashboard tracking team tendencies, situational success rates, and movement-based metrics for game planning."
@@ -57,6 +59,8 @@
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
+    - Built and maintained a weekly opponent scouting dashboard tracking team tendencies, situational success rates, and movement-based metrics for game planning.
+
 - id: uf-lstm-route-model
   title: "LSTM Route Classification Model"
   excerpt: "Developed an LSTM sequence model to classify receiver routes and impute missing or inconsistent route labels for scouting and film analysis."
@@ -67,6 +71,8 @@
   links: []
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
+
+    - Developed an LSTM sequence model to classify receiver routes and impute missing or inconsistent route labels for scouting and film analysis.
 
     ## Documentation
 
@@ -83,6 +89,8 @@
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
+    - Collaborated with analysts to build a personnel scouting dashboard covering over 10,000 FBS and FCS players with eligibility status, production stats, athleticism metrics, and player evaluation grades.
+
 - id: uf-matchup-evaluation-tools
   title: "Matchup & Player Evaluation Tools"
   excerpt: "Created matchup and player evaluation tools, including OL vs. DL similarity scores, to support weekly opponent preparation."
@@ -93,6 +101,8 @@
   links: []
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
+
+    - Created matchup and player evaluation tools, including OL vs. DL similarity scores, to support weekly opponent preparation.
 
 - id: uf-player-grading-partnership
   title: "Player Grading & Evaluation"
@@ -107,6 +117,8 @@
 
     ![Player grading example — tracking data visualization](/images/analytics_grade_example.png)
 
+    - Partnered with coaches and personnel staff on player grading and evaluation while delivering rapid ad-hoc reporting.
+
 - id: uf-intern-recruiting
   title: "Intern Candidate Evaluation"
   excerpt: "Participated in candidate evaluation and screening for Spring 2027 intern applicants."
@@ -117,6 +129,8 @@
   links: []
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
+
+    - Participated in candidate evaluation and screening for Spring 2027 intern applicants.
 
 - id: nfl-scouting-dashboard
   title: "NFL Scouting & Player Evaluation Dashboard"
@@ -165,6 +179,7 @@
 
     ![Dual-Threat Quarterbacks](/images/dualthreat.png)
 
+    - Used cfbfastR in R to study 337 Power Five QB seasons (2006–2025), grouping QBs by the 75th percentile of pass and rush TDs to test scoring efficiency.
     - Ran forward-selection QBR models and ANOVA/Tukey tests, finding dual-threat QBs lift success rate, points per scoring chance, and QBR after team FPI, weather, and league controls.
 
 - id: elite-cfb-teams
@@ -215,6 +230,7 @@
   body: |
     NFL Big Data Bowl · Fall 2025 & Fall 2026
 
+    - Competed in the 2026 NFL Data Analytics Bowl, predicting post-throw player movement using XGBoost on NFL Next Gen Stats tracking data.
     - Led a team in the 2027 NFL Data Analytics Bowl evaluating NFL Combine tracking data to model player success in the league.
 
     ## Presentation
@@ -240,6 +256,7 @@
 
     ![Total Wins Prediction Model](/images/winsmodel.png)
 
+    - Built a season-level linear regression model using college football data (2004–2025) to predict total wins and evaluate whether elite teams can be identified statistically.
     - Pulled, cleaned, and aggregated game and season data in R using cfbfastR, then selected predictors through LASSO, VIF, and AIC-based backward elimination.
 
 - id: coin-toss-strategy
@@ -261,6 +278,8 @@
 
     ![Coin Toss Strategy](/images/cointoss.png)
 
+    - Analyzed opening-kickoff possession and scoring probability using multi-season CFB play-by-play data.
+
     ## Papers & Game Prep Reports
 
     - [Florida vs. Alabama: Coin Toss & Kickoff Strategy](/pdfs/Coin%20Toss%20Analysis%20—%20Florida%20vs%20Alabama.pdf) — Pre-game analytical report detailing optimal coin toss decisions based on opponent scoring probabilities and historical kickoff data.
@@ -279,6 +298,7 @@
 
     ![Syracuse Football Analytics Blitz](/images/syracuse_DB.png)
 
+    - Analyzed NFL dynamic kickoff data and presented findings in a team setting to a panel of judges.
     - Presented findings on the effect of Cover 2 coverage on opposing offenses.
 
     ## Presentations
