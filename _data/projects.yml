@@ -112,16 +112,12 @@
   date: 2026-10-03
   featured: false
   tags: [Python, Data Analytics]
-  image: /images/ol_dl_similarity_georgia_state.png
+  image: /images/gators.png
   links: []
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
     - Created matchup and player evaluation tools, including OL vs. DL similarity scores, to support weekly opponent preparation.
-
-    ![OL vs. DL similarity comps for a Georgia State game plan](/images/ol_dl_similarity_georgia_state.png)
-
-    ![DL vs. OL similarity comps for a Georgia State game plan](/images/dl_ol_similarity_georgia_state.png)
 
     ## Documentation
 
