@@ -128,6 +128,12 @@
 
     ![OL/DL similarity comps — Oregon State vs Washington State, 2025](/images/ol_dl_similarity_demo.png)
 
+    ### How a block is evaluated
+
+    ![Run block evaluation — blocker vs. defender leverage, frame by frame](/images/run_block_eval.gif)
+
+    *Underneath the comps is a frame-by-frame leverage model. For each blocker it tracks the defender he is responsible for and scores who is winning position through the rep, resolving to a win or loss per man. Linemen are shown by position only and the play is keyed by its tracking id.*
+
     *Demonstration build on a neutral matchup (Oregon State vs Washington State, 2025). Washington State's entire defensive front arrived by transfer, so Oregon State had faced none of them. For each blocker the engine finds the closest comparable defender he has played — here pulling matches from Texas Tech, Wake Forest and Appalachian State — and states the component-level reasons they match or differ.*
 
 - id: uf-player-grading-partnership
