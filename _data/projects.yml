@@ -49,9 +49,13 @@
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
-    - Authored 13 comprehensive 29-page opponent advance scouting reports covering every 2026 opponent, featuring statistical tables, coaching staff profiles, and targeted game-plan recommendations to exploit opponent weaknesses.
+    - Authored a 29-page advance scouting report for each of the 13 opponents on the 2026 schedule, delivered on the weekly game-prep cycle.
+    - Built the statistical tables on custom charting definitions written for specific coaching questions, rather than off-the-shelf box-score numbers.
+    - Profiled each opposing coaching staff alongside the personnel and formation tendencies that shape how they call a game.
+    - Closed every report with targeted game-plan recommendations, so the analysis arrived as decisions rather than tables.
+    - Automated the data pull and table generation so a report could be rebuilt as new film was charted during the week.
 
-    The reports are built on custom charting definitions rather than off-the-shelf stats. One such definition is published below: the Outside Zone Cutback Window isolates true outside-zone runs, freezes the play at the moment the back reads the defense, and measures the backside window the front seven leaves open.
+    One of those charting definitions is published below. The Outside Zone Cutback Window isolates true outside-zone runs, freezes the play at the moment the back reads the defense, and measures the backside window the front seven leaves open.
 
 - id: uf-weekly-scouting-dashboard
   title: "Weekly Opponent Scouting Dashboard"
@@ -103,7 +107,11 @@
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
-    - Collaborated with analysts to build a personnel scouting dashboard covering over 10,000 FBS and FCS players with eligibility status, production stats, athleticism metrics, and player evaluation grades.
+    - Collaborated with analysts to build a personnel scouting dashboard covering over 10,000 FBS and FCS players in one searchable board.
+    - Tracks eligibility for every player, so staff can filter instantly to who is actually available rather than checking case by case.
+    - Joins production statistics, athletic measurables and evaluation grades onto a single player record, replacing a scatter of separate spreadsheets.
+    - Sits on an analytics database that consolidates several third-party data feeds into one schema, which is what makes the cross-source joins possible.
+    - Built in Python and SQL so filtering, sorting and player comparison run against live data instead of a periodic export.
 
 - id: uf-matchup-evaluation-tools
   title: "Matchup & Player Evaluation Tools"
@@ -136,7 +144,11 @@
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
-    - Partnered with coaches and personnel staff on player grading and evaluation while delivering rapid ad-hoc reporting.
+    - Partnered with coaches and personnel staff on player grading and evaluation, and delivered rapid ad-hoc reporting on request during the season.
+    - Built position-specific grading rubrics, so each position is scored on the skills that actually decide play at it rather than one generic formula.
+    - Grades are computed from player-tracking data across FBS, putting every player at a position on a comparable 0-100 scale.
+    - Output feeds downstream scouting tools, including a scout watch-list and an interactive lineup view.
+    - The full methodology is documented and published, so a grade can be traced back to the inputs that produced it.
 
     ## Methodology
 
