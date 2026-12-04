@@ -53,6 +53,8 @@
     - **Opponent scouting dashboard** — the live dashboard behind the weekly reports.
     - **Advance tables** — statistical tables pulled into each opponent report (demos on file: Kentucky offense/defense advance tables).
 
+    ![Blitz tendency advance tables](/images/opponent_advance_tables_blitz.png)
+
 - id: uf-weekly-scouting-dashboard
   title: "Weekly Opponent Scouting Dashboard"
   excerpt: "Built and maintained a weekly opponent scouting dashboard tracking team tendencies, situational success rates, and movement-based metrics for game planning."
@@ -179,6 +181,8 @@
     ![Individual player grade profile](/images/player_grade_profile.gif)
 
     ![Closing-speed grade methodology for defensive backs](/images/s_closing_grade_methodology.png)
+
+    ![Opponent lineup with analytics grades applied](/images/opponent_lineup_grades.png)
 
     ## Methodology
 
