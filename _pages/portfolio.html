@@ -8,13 +8,10 @@ author_profile: true
 {% include base_path %}
 
 <div class="pf-feed">
-  {% assign sorted_portfolio = site.portfolio | sort: 'date' | reverse %}
+  {% assign sorted_portfolio = site.data.projects | sort: 'date' | reverse %}
   {% for post in sorted_portfolio %}
-    {% if post.header.teaser %}
-      {% capture teaser %}{{ post.header.teaser }}{% endcapture %}
-    {% else %}
-      {% assign teaser = nil %}
-    {% endif %}
+    {% assign teaser = post.image %}
+    {% assign post_url = "/portfolio/" | append: post.id | append: "/" %}
 
     <div class="pf-item{% if post.featured %} pf-item--featured{% endif %}">
 
@@ -24,7 +21,7 @@ author_profile: true
 
       <div class="pf-card">
         {% if teaser %}
-          <a href="{{ base_path }}{{ post.url }}" class="pf-card__image-wrap">
+          <a href="{{ base_path }}{{ post_url }}" class="pf-card__image-wrap">
             <img class="pf-card__image"
               src="{% if teaser contains '://' %}{{ teaser }}{% else %}{{ teaser | prepend: '/' | replace: '//', '/' | prepend: base_path }}{% endif %}"
               alt="{{ post.title }}" />
@@ -41,22 +38,22 @@ author_profile: true
           </div>
 
           <h2 class="pf-title">
-            <a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>
+            <a href="{{ base_path }}{{ post_url }}">{{ post.title }}</a>
           </h2>
 
           {% if post.excerpt %}
             <p class="pf-excerpt">{{ post.excerpt | markdownify | strip_html }}</p>
           {% endif %}
 
-          {% if post.portfolio_tags %}
+          {% if post.tags %}
             <div class="pf-tags">
-              {% for tag in post.portfolio_tags %}
+              {% for tag in post.tags %}
                 <span class="pf-tag">{{ tag }}</span>
               {% endfor %}
             </div>
           {% endif %}
 
-          <a href="{{ base_path }}{{ post.url }}" class="pf-cta">View Project <span class="pf-cta__arrow">→</span></a>
+          <a href="{{ base_path }}{{ post_url }}" class="pf-cta">View Project <span class="pf-cta__arrow">→</span></a>
         </div>
       </div>
 

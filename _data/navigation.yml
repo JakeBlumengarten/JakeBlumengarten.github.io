@@ -10,8 +10,6 @@
 main:
   - title: "Portfolio"
     url: /portfolio/
-  - title: "Classwork"
-    url: /classwork/
   - title: "Resume"
     url: /resume/
   - title: "Contact"
