@@ -20,7 +20,7 @@ layout: default
 
         <div class="project-header">
           {% if proj.date %}
-            <time class="project-header__date">{{ proj.date | date: "%B %Y" }}</time>
+            <time class="project-header__date">{% if proj.date_label %}{{ proj.date_label }}{% else %}{{ proj.date | date: "%B %Y" }}{% endif %}</time>
           {% endif %}
           {% if proj.tags %}
             <div class="project-header__tags">

@@ -39,13 +39,11 @@
   title: "Opponent Advance Scouting Reports"
   excerpt: "Authored 13 comprehensive 29-page opponent advance scouting reports covering every 2026 opponent, featuring statistical tables, coaching staff profiles, and targeted game-plan recommendations to exploit opponent weaknesses."
   date: 2026-10-07
+  date_label: "Fall 26"
   featured: true
   tags: [PowerPoint, Data Analytics]
   image: /images/gators.png
-  links:
-    - label: "Charting Methodology"
-      url: /files/oz_cutback_methodology.pdf
-      icon: external
+  links: []
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
@@ -55,12 +53,11 @@
     - Closed every report with targeted game-plan recommendations, so the analysis arrived as decisions rather than tables.
     - Automated the data pull and table generation so a report could be rebuilt as new film was charted during the week.
 
-    One of those charting definitions is published below. The Outside Zone Cutback Window isolates true outside-zone runs, freezes the play at the moment the back reads the defense, and measures the backside window the front seven leaves open.
-
 - id: uf-weekly-scouting-dashboard
-  title: "Weekly Opponent Scouting Dashboard"
+  title: "Opponent Scouting Dashboard"
   excerpt: "Built and maintained a weekly opponent scouting dashboard tracking team tendencies, situational success rates, and movement-based metrics for game planning."
   date: 2026-10-06
+  date_label: "Fall 26"
   featured: true
   tags: [Python, SQL, Data Viz]
   image: /images/cv_player_overlays.gif
@@ -68,14 +65,21 @@
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
-    - Built and maintained a weekly opponent scouting dashboard tracking team tendencies, situational success rates, and movement-based metrics for game planning.
+    - Built and maintained the opponent scouting dashboard the staff works out of each week, covering team tendencies, situational success rates and movement-based metrics for game planning.
+    - Grew it into roughly fifteen views, each answering a different prep question: opponent identity and situational profile, personnel and lineup, offensive-line and defensive-line matchups, alignment, rankings, film and tracking.
+    - Served by a Python backend of around sixty endpoints over a React and TypeScript front end, so a question asked in a meeting can be answered in the room rather than in a follow-up email.
+    - Reads from a local analytics database fed by the tracking-data warehouse, with the heavy weekly pulls cached so the pages stay responsive during prep.
+    - Added a status page that checks the data behind every view and reports what is stale or broken, after a silent failure left part of the board three weeks out of date while still looking current.
 
     ![Computer-vision player overlays on game film](/images/cv_player_overlays.gif)
+
+    *Computer-vision overlays, one of the tracking views: player positions and assignments drawn onto game film.*
 
 - id: uf-lstm-route-model
   title: "LSTM Route Classification Model"
   excerpt: "Developed an LSTM sequence model to classify receiver routes and impute missing or inconsistent route labels for scouting and film analysis."
   date: 2026-10-05
+  date_label: "Fall 26"
   featured: true
   tags: [Python, ML, LSTM]
   image: /images/routes_high_confidence.gif
@@ -97,6 +101,7 @@
   title: "Personnel Scouting Dashboard"
   excerpt: "Collaborated with analysts to build a personnel scouting dashboard covering over 10,000 FBS and FCS players with eligibility status, production stats, athleticism metrics, and player evaluation grades."
   date: 2026-10-04
+  date_label: "Fall 26"
   featured: true
   tags: [Python, SQL, Data Viz]
   image: /images/gators.png
@@ -117,6 +122,7 @@
   title: "Matchup & Player Evaluation Tools"
   excerpt: "Created matchup and player evaluation tools, including OL vs. DL similarity scores, to support weekly opponent preparation."
   date: 2026-10-03
+  date_label: "Fall 26"
   featured: false
   tags: [Python, Data Analytics]
   image: /images/ol_dl_similarity_demo.png
@@ -128,18 +134,13 @@
 
     ![OL/DL similarity comps — Oregon State vs Washington State, 2025](/images/ol_dl_similarity_demo.png)
 
-    ### How a block is evaluated
-
-    ![Run block evaluation — blocker vs. defender leverage, frame by frame](/images/run_block_eval.gif)
-
-    *Underneath the comps is a frame-by-frame leverage model. For each blocker it tracks the defender he is responsible for and scores who is winning position through the rep, resolving to a win or loss per man. Linemen are shown by position only and the play is keyed by its tracking id.*
-
     *Demonstration build on a neutral matchup (Oregon State vs Washington State, 2025). Washington State's entire defensive front arrived by transfer, so Oregon State had faced none of them. For each blocker the engine finds the closest comparable defender he has played — here pulling matches from Texas Tech, Wake Forest and Appalachian State — and states the component-level reasons they match or differ.*
 
 - id: uf-player-grading-partnership
   title: "Player Grading & Evaluation"
   excerpt: "Partnered with coaches and personnel staff on player grading and evaluation while delivering rapid ad-hoc reporting."
   date: 2026-10-02
+  date_label: "Fall 26"
   featured: false
   tags: [Data Analytics]
   image: /images/gators.png
@@ -154,7 +155,7 @@
     - Built position-specific grading rubrics, so each position is scored on the skills that actually decide play at it rather than one generic formula.
     - Grades are computed from player-tracking data across FBS, putting every player at a position on a comparable 0-100 scale.
     - Output feeds downstream scouting tools, including a scout watch-list and an interactive lineup view.
-    - The full methodology is documented and published, so a grade can be traced back to the inputs that produced it.
+    - Every grade is traceable back to the inputs that produced it, with the rubric and weights documented for the staff who use it.
 
     ## Methodology
 
@@ -162,8 +163,6 @@
     - Apply a schedule-strength adjustment so production stats are discounted by conference tier, while athletic measurables and size stay untouched.
     - Scale each skill to 0–100, multiply by its position-specific rubric weight, and sum to build the core grade.
     - Layer in size and penalty discipline, shrink small samples toward average, then rescale the board so the top player scores 100.
-
-    [Full Methodology Documentation](https://docs.google.com/document/d/102NGhTxcTPPDhcZOXMqSForArr-3-1AKHfdVZJoMmN0/edit)
 
 - id: nfl-scouting-dashboard
   title: "NFL Scouting & Player Evaluation Dashboard"

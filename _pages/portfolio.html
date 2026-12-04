@@ -16,7 +16,7 @@ author_profile: true
     <div class="pf-item{% if post.featured %} pf-item--featured{% endif %}">
 
       <div class="pf-marker">
-        <span class="pf-number">{{ post.date | date: "%b %Y" }}</span>
+        <span class="pf-number">{% if post.date_label %}{{ post.date_label }}{% else %}{{ post.date | date: "%b %Y" }}{% endif %}</span>
       </div>
 
       <div class="pf-card">
@@ -33,7 +33,7 @@ author_profile: true
 
         <div class="pf-card__body">
           <div class="pf-card__meta">
-            <time class="pf-date">{{ post.date | date: "%B %Y" }}</time>
+            <time class="pf-date">{% if post.date_label %}{{ post.date_label }}{% else %}{{ post.date | date: "%B %Y" }}{% endif %}</time>
             {% if post.featured %}<span class="pf-featured-label">★ Featured Project</span>{% endif %}
           </div>
 
