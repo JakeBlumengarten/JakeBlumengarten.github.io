@@ -48,6 +48,11 @@
 
     - Authored 13 comprehensive 29-page opponent advance scouting reports covering every 2026 opponent, featuring statistical tables, coaching staff profiles, and targeted game-plan recommendations to exploit opponent weaknesses.
 
+    ## Pieces of This Project
+
+    - **Opponent scouting dashboard** — the live dashboard behind the weekly reports.
+    - **Advance tables** — statistical tables pulled into each opponent report (demos on file: Kentucky offense/defense advance tables).
+
 - id: uf-weekly-scouting-dashboard
   title: "Weekly Opponent Scouting Dashboard"
   excerpt: "Built and maintained a weekly opponent scouting dashboard tracking team tendencies, situational success rates, and movement-based metrics for game planning."
@@ -60,6 +65,10 @@
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
     - Built and maintained a weekly opponent scouting dashboard tracking team tendencies, situational success rates, and movement-based metrics for game planning.
+
+    ## Pieces of This Project
+
+    - **Weekly scouting hub** — the automation that assembles the dashboard each week.
 
 - id: uf-lstm-route-model
   title: "LSTM Route Classification Model"
@@ -74,6 +83,12 @@
 
     - Developed an LSTM sequence model to classify receiver routes and impute missing or inconsistent route labels for scouting and film analysis.
 
+    ## Pieces of This Project
+
+    - **Receiver route classification** — the LSTM model itself (demo on file: high-confidence route predictions GIF).
+    - **Route-concept model** — grouping classified routes into coaching concepts (demo on file: concepts-by-type GIF).
+    - **Route Explorer** — interactive tool for browsing classified routes.
+
     ## Documentation
 
     - [Route Concept Model Documentation](/files/routes_concept_model_documentation.pdf) — Design and architecture of the ML route concept models.
@@ -85,11 +100,20 @@
   featured: true
   tags: [Python, SQL, Data Viz]
   image: /images/gators.png
-  links: []
+  links:
+    - label: "View Code"
+      url: "https://github.com/jdhaddock22/GatorsFBAnalytics/blob/main/dashboard/README.md"
+      icon: github
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
     - Collaborated with analysts to build a personnel scouting dashboard covering over 10,000 FBS and FCS players with eligibility status, production stats, athleticism metrics, and player evaluation grades.
+
+    ## Pieces of This Project
+
+    - **Eligibility + roster-history system** — tracks player eligibility and roster history over time.
+    - **Analytics database + refresh pipeline** — the backing database and its automated refresh.
+    - **Agency data + ID recovery** — reconciling agency data with internal player IDs.
 
 - id: uf-matchup-evaluation-tools
   title: "Matchup & Player Evaluation Tools"
@@ -104,6 +128,11 @@
 
     - Created matchup and player evaluation tools, including OL vs. DL similarity scores, to support weekly opponent preparation.
 
+    ## Pieces of This Project
+
+    - **OL/DL matchup** — the similarity-score tool itself (demos on file: component-notes and similarity graphics from the Kentucky matchup).
+    - **WR/CB matchup graphics** — equivalent matchup visuals for the secondary (demos on file: offense/defense matchup graphics from the Texas matchup).
+
 - id: uf-player-grading-partnership
   title: "Player Grading & Evaluation"
   excerpt: "Partnered with coaches and personnel staff on player grading and evaluation while delivering rapid ad-hoc reporting."
@@ -111,13 +140,22 @@
   featured: false
   tags: [Data Analytics]
   image: /images/gators.png
-  links: []
+  links:
+    - label: "View Code"
+      url: "https://github.com/jdhaddock22/GatorsFBAnalytics/blob/main/analytics_grades/README.md"
+      icon: github
   body: |
     Florida Football Data Analyst Intern · UF Football · Fall 2026
 
     ![Player grading example — tracking data visualization](/images/analytics_grade_example.png)
 
     - Partnered with coaches and personnel staff on player grading and evaluation while delivering rapid ad-hoc reporting.
+
+    ## Pieces of This Project
+
+    - **Position analytics grades** — the objective grading system itself.
+    - **Scout watch-list generation** — surfaces players to watch based on grades and production.
+    - **Interactive lineup + player profiles** — browsable profiles tied to the grades.
 
 - id: nfl-scouting-dashboard
   title: "NFL Scouting & Player Evaluation Dashboard"
