@@ -74,6 +74,10 @@
 
     - Developed an LSTM sequence model to classify receiver routes and impute missing or inconsistent route labels for scouting and film analysis.
 
+    ## Documentation
+
+    - [Route Concept Model Documentation](/files/routes_concept_model_documentation.pdf) — Design and architecture of the ML route concept models.
+
 - id: uf-personnel-scouting-dashboard
   title: "Personnel Scouting Dashboard"
   excerpt: "Collaborated with analysts to build a personnel scouting dashboard covering over 10,000 FBS and FCS players with eligibility status, production stats, athleticism metrics, and player evaluation grades."
@@ -110,6 +114,8 @@
   links: []
   body: |
     Florida Football Data Analyst Intern · UF Football · February 2026 – Present
+
+    ![Player grading example — tracking data visualization](/images/analytics_grade_example.png)
 
     - Partnered with coaches and personnel staff on player grading and evaluation while delivering rapid ad-hoc reporting.
 
@@ -278,5 +284,24 @@
 
     - [Florida vs. Alabama: Coin Toss & Kickoff Strategy](/pdfs/Coin%20Toss%20Analysis%20—%20Florida%20vs%20Alabama.pdf) — Pre-game analytical report detailing optimal coin toss decisions based on opponent scoring probabilities and historical kickoff data.
     - [Mississippi State: Possession Efficiency Tracker](/pdfs/CoinToss_MississipiState.xlsx%20-%20Sheet1.pdf) — Drive-level possession efficiency breakdown for an opponent-specific game prep report.
+
+- id: football-analytics-blitz
+  title: "Football Analytics Blitz"
+  excerpt: "Analyzed NFL dynamic kickoff data and presented findings in a team setting to a panel of judges."
+  date: 2026-02-14
+  featured: false
+  tags: [R, Presentation, CFB]
+  image: /images/syracuse_DB.png
+  links: []
+  body: |
+    Football Analytics Blitz · February 2025 & February 2026
+
+    ![Syracuse Football Analytics Blitz](/images/syracuse_DB.png)
+
+    - Analyzed NFL dynamic kickoff data and presented findings in a team setting to a panel of judges.
+    - Presented findings on the effect of Cover 2 coverage on opposing offenses.
+
+    ## Presentations
+
     - [Syracuse Blitz 2025](/pdfs/Sample%20Work%20NFL%20kickoff%20data.pdf) — Kickoff strategy analysis presented at Syracuse Blitz 2025.
-    - [Syracuse Blitz 2026](/pdfs/SyracuseBlitz26.pdf) — Updated kickoff strategy presentation for Syracuse Blitz 2026.
+    - [Syracuse Blitz 2026](/pdfs/SyracuseBlitz26.pdf) — Cover 2 coverage analysis presented at Syracuse Blitz 2026.
