@@ -35,98 +35,96 @@
 #               and ![alt](/images/file.png) to drop in an image.
 # ============================================================
 
-- id: uf-opponent-scouting
-  title: "UF Football — Opponent Advance Scouting"
-  excerpt: "Automated weekly opponent scouting system translating play-by-play data into defensive profiles and formation-based concept analysis for UF Football."
-  date: 2026-09-01
+- id: uf-opponent-scouting-reports
+  title: "Opponent Advance Scouting Reports"
+  excerpt: "Authored 13 comprehensive 29-page opponent advance scouting reports covering every 2026 opponent, featuring statistical tables, coaching staff profiles, and targeted game-plan recommendations to exploit opponent weaknesses."
+  date: 2026-02-07
+  featured: true
+  tags: [PowerPoint, Data Analytics]
+  image: /images/gators.png
+  links: []
+  body: |
+    Florida Football Data Analyst Intern · UF Football · February 2026 – Present
+
+    - Authored 13 comprehensive 29-page opponent advance scouting reports covering every 2026 opponent, featuring statistical tables, coaching staff profiles, and targeted game-plan recommendations to exploit opponent weaknesses.
+
+- id: uf-weekly-scouting-dashboard
+  title: "Weekly Opponent Scouting Dashboard"
+  excerpt: "Built and maintained a weekly opponent scouting dashboard tracking team tendencies, situational success rates, and movement-based metrics for game planning."
+  date: 2026-02-06
   featured: true
   tags: [Python, SQL, Data Viz]
   image: /images/gators.png
   links: []
   body: |
-    Fall 2026 · UF Football
+    Florida Football Data Analyst Intern · UF Football · February 2026 – Present
 
-    * **Automated Opponent Advance Reports:** Architected a weekly automated system to translate raw play-by-play data into comprehensive opponent scouting profiles, eliminating hours of manual compilation.
-    * **Defensive Output Metrics:** Designed workflows to calculate and track defensive yards-per-play (YPP) allowed and success rates, segmenting performance across defensive packages, coverages, and personnel groupings.
-    * **Formation-Based Concept Analysis:** Developed multi-layered visualizations that map pass concept frequency and effectiveness (Yards per Target) against specific offensive formations and defensive alignments, helping coaches spot schematic vulnerabilities.
+    - Built and maintained a weekly opponent scouting dashboard tracking team tendencies, situational success rates, and movement-based metrics for game planning.
 
-    ## Tech Stack
-
-    Python · SQL · pandas
-
-- id: uf-scouting-dashboard
-  title: "UF Football — Scouting Dashboard & Film Review"
-  excerpt: "Streamlit scouting dashboard on Azure, with an integrated film review tool linking statistical tables directly to game film."
-  date: 2026-09-15
+- id: uf-lstm-route-model
+  title: "LSTM Route Classification Model"
+  excerpt: "Developed an LSTM sequence model to classify receiver routes and impute missing or inconsistent route labels for scouting and film analysis."
+  date: 2026-02-05
   featured: true
-  tags: [Python, Streamlit, Azure]
+  tags: [Python, ML, LSTM]
   image: /images/gators.png
   links: []
   body: |
-    Fall 2026 · UF Football
+    Florida Football Data Analyst Intern · UF Football · February 2026 – Present
 
-    * **Interactive Scouting Dashboard:** Designed and deployed a Streamlit dashboard on Azure, giving coaches and personnel staff real-time access to player profiles, snaps, and roster composition metrics.
-    * **Integrated Film Review Tool:** Engineered a custom video interface linking statistical data tables directly to game film. Staff can filter defensive tables for specific scenarios (e.g., third-down success rate in nickel packages) and immediately watch the associated play-by-play film.
+    - Developed an LSTM sequence model to classify receiver routes and impute missing or inconsistent route labels for scouting and film analysis.
 
-    ## Tech Stack
-
-    Python · Streamlit · Azure
-
-- id: uf-player-grading-tracking
-  title: "UF Football — Player Grading & Tracking Analytics"
-  excerpt: "Co-engineered Florida's deployed 30-to-100 player grading system, plus Voronoi spatial modeling and R&D tracking prototypes for defender reaction times."
-  date: 2026-10-01
+- id: uf-personnel-scouting-dashboard
+  title: "Personnel Scouting Dashboard"
+  excerpt: "Collaborated with analysts to build a personnel scouting dashboard covering over 10,000 FBS and FCS players with eligibility status, production stats, athleticism metrics, and player evaluation grades."
+  date: 2026-02-04
   featured: true
-  tags: [Python, ML, Tracking Data]
+  tags: [Python, SQL, Data Viz]
   image: /images/gators.png
   links: []
   body: |
-    Fall 2026 · UF Football
+    Florida Football Data Analyst Intern · UF Football · February 2026 – Present
 
-    * **Florida Deployed Player Grading System:** Co-engineered the official 30-to-100 grading system used by Florida Football staff to evaluate FBS prospects and roster performance. The system automatically ingests Zelus IDM tracking data (80%) and Teamworks telemetry metrics (20%), applying SRS-style schedule adjustments and Bayesian shrinkage to resolve sample-size volatility.
-    * **Spatial Run-Blocking Analysis:** Implemented Voronoi-based spatial modeling to evaluate offensive line performance, measuring each lineman's "area of influence" and win rates during run-blocking assignments.
-    * **High-Complexity Tracking Prototypes (R&D):** Sourced and processed telemetry data to model defender reaction times and closing acceleration. Built high-complexity prototypes to measure safety reactions from snap to movement initiation and closing velocity from the receiver's route break.
+    - Collaborated with analysts to build a personnel scouting dashboard covering over 10,000 FBS and FCS players with eligibility status, production stats, athleticism metrics, and player evaluation grades.
 
-    ### Telemetry Modeling Prototype (R&D Example)
-    Below is an R&D prototype of a safety closing grade tracking visualization. While not deployed in the final weekly database, it illustrates how raw telemetry data was modeled to measure reaction times, closing acceleration, and distance to target from the route break to pass arrival.
-
-    ![S Closing Grade example — tracking data visualization](/images/analytics_grade_example.png)
-
-    ## Documentation & Methodology Papers
-
-    - [Route Concept Model Documentation](/files/routes_concept_model_documentation.pdf) — Design and architecture of the ML route concept models.
-    - **Analytics Grades V1.0** — Comprehensive objective 30-to-100 player grading system, including opponent adjustment (SRS-style), Bayesian shrinkage for small samples, and position-specific rubrics built from tracking data (Zelus IDM & Telemetry).
-      - *Skills & Methodologies:* Bayesian shrinkage, SRS-style opponent/schedule adjustments, sports telemetry & tracking data integration (Zelus IDM & Teamworks), multi-factor rubric design, min-max normalization, SQL, Python (pandas, NumPy).
-    - **Forty Times Correlation Analysis** — Study correlating combine metrics with on-field velocity.
-      - *Skills & Methodologies:* Linear regression & Pearson correlation analysis, exploratory data analysis (EDA), combine athletic testing vs. on-field GPS tracking validation, position-specific stratification (DB/WR), Python & R.
-
-    ## Interactive Visualizations & Demos
-
-    - [OL Run Blocking Spatial Demo (Voronoi)](https://youtu.be/PUy2uqKLgvc) — Dynamic tracking visualization for offensive line run blocking evaluation.
-    - [Safety Box Tackling Analysis](https://youtu.be/PS6Qxpb1JTE) — Defensive secondary pursuit and box tackling evaluation.
-    - [Safety Reaction Time Tracking](https://youtu.be/PZ--IQvmd5A) — Measure of safety reaction times from snap to movement initiation.
-
-    ## Tech Stack
-
-    Python · PyTorch · Keras · pandas · R
-
-- id: uf-transfer-portal-roster
-  title: "UF Football — Transfer Portal & Roster Operations"
-  excerpt: "Predictive pipeline for monitoring transfer portal entry risk, plus automated roster data normalization for personnel evaluation."
-  date: 2026-11-01
+- id: uf-matchup-evaluation-tools
+  title: "Matchup & Player Evaluation Tools"
+  excerpt: "Created matchup and player evaluation tools, including OL vs. DL similarity scores, to support weekly opponent preparation."
+  date: 2026-02-03
   featured: false
-  tags: [Python, SQL, Automation]
+  tags: [Python, Data Analytics]
   image: /images/gators.png
   links: []
   body: |
-    Fall 2026 · UF Football
+    Florida Football Data Analyst Intern · UF Football · February 2026 – Present
 
-    * **Predictive Movement Modeling:** Constructed an analytics pipeline to monitor and predict potential athlete portal entry using eligibility status, historical trends, and roster depth charts.
-    * **Automated Personnel Management:** Developed data normalization scripts to manage, clean, and synchronize extensive collegiate rosters and scouting databases, maintaining 100% data integrity for high-volume personnel evaluation.
+    - Created matchup and player evaluation tools, including OL vs. DL similarity scores, to support weekly opponent preparation.
 
-    ## Tech Stack
+- id: uf-player-grading-partnership
+  title: "Player Grading & Evaluation"
+  excerpt: "Partnered with coaches and personnel staff on player grading and evaluation while delivering rapid ad-hoc reporting."
+  date: 2026-02-02
+  featured: false
+  tags: [Data Analytics]
+  image: /images/gators.png
+  links: []
+  body: |
+    Florida Football Data Analyst Intern · UF Football · February 2026 – Present
 
-    Python · SQL · Google Sheets API
+    - Partnered with coaches and personnel staff on player grading and evaluation while delivering rapid ad-hoc reporting.
+
+- id: uf-intern-recruiting
+  title: "Intern Candidate Evaluation"
+  excerpt: "Participated in candidate evaluation and screening for Spring 2027 intern applicants."
+  date: 2026-02-01
+  featured: false
+  tags: [Recruiting]
+  image: /images/gators.png
+  links: []
+  body: |
+    Florida Football Data Analyst Intern · UF Football · February 2026 – Present
+
+    - Participated in candidate evaluation and screening for Spring 2027 intern applicants.
 
 - id: nfl-scouting-dashboard
   title: "NFL Scouting & Player Evaluation Dashboard"
@@ -160,8 +158,8 @@
     - Side-by-side comparison tool for roster construction decisions
 
 - id: dual-threat-qbs
-  title: "Evaluating the Impact of Dual-Threat Quarterbacks"
-  excerpt: "Econometric analysis of whether quarterback mobility provides independent value beyond traditional passing statistics and team strength."
+  title: "Dual-Threat QB Study"
+  excerpt: "Used cfbfastR in R to study 337 Power Five QB seasons (2006–2025), grouping QBs by the 75th percentile of pass and rush TDs to test scoring efficiency."
   date: 2026-01-01
   featured: false
   tags: [R, Econometrics, Regression, CFB]
@@ -171,25 +169,12 @@
       url: "http://rpubs.com/jakeblum54/1383724"
       icon: chart
   body: |
-    As college football offenses have evolved to feature more mobile quarterbacks, the question of whether rushing ability provides *independent* value — beyond what can be explained by passing efficiency and team quality — becomes increasingly important for evaluation and recruiting.
-
-    ## Overview
-
-    Modeled passing QBR as a function of passing efficiency, rushing production, team context, and competition level using game- and season-level data from FBS quarterbacks. The central question: does dual-threat ability show up as a statistically significant independent predictor of performance?
+    Dual-Threat QB Study · January 2026
 
     ![Dual-Threat Quarterbacks](/images/dualthreat.png)
 
-    ## Technical Approach
-
-    - Assembled a multi-season dataset of FBS quarterback performance using `cfbfastR`
-    - Engineered features capturing rushing contribution (yards, attempts, scramble rate) distinct from designed passing plays
-    - Controlled for team offensive line quality, strength of schedule, and opponent pass defense
-    - Applied multivariate regression with VIF-based multicollinearity checks and LASSO-guided variable selection
-    - Tested robustness across season-level and game-level samples
-
-    ## Key Finding
-
-    Quarterback mobility contributes measurable independent value in certain game contexts — particularly against elite pass defenses — though the effect size varies significantly by competition level and offensive system.
+    - Used cfbfastR in R to study 337 Power Five QB seasons (2006–2025), grouping QBs by the 75th percentile of pass and rush TDs to test scoring efficiency.
+    - Ran forward-selection QBR models and ANOVA/Tukey tests, finding dual-threat QBs lift success rate, points per scoring chance, and QBR after team FPI, weather, and league controls.
 
 - id: elite-cfb-teams
   title: "Identifying Elite College Football Teams Statistically"
@@ -226,8 +211,8 @@
     A small cluster of efficiency metrics — particularly defensive points allowed per drive and offensive success rate — reliably identifies elite programs independent of school size or historical prestige.
 
 - id: nfl-big-data-bowl
-  title: "NFL Big Data Bowl 2025 — Play Prediction"
-  excerpt: "Machine learning submission utilizing XGBoost to predict player movements after the football is thrown using NFL tracking data."
+  title: "NFL Big Data Bowl"
+  excerpt: "Competed in the 2026 NFL Data Analytics Bowl, predicting post-throw player movement using XGBoost on NFL Next Gen Stats tracking data."
   date: 2025-12-12
   featured: false
   tags: [Python, XGBoost, ML, Tracking Data]
@@ -237,27 +222,18 @@
       url: "https://github.com/JakeBlumengarten/NFLBDB"
       icon: github
   body: |
-    Official submission to the NFL's Big Data Bowl 2025 Prediction Competition. The core objective was to predict player movements and end positions on passing plays using pre-snap and in-flight tracking data.
+    NFL Big Data Bowl · Fall 2025 & Fall 2026
 
-    ## Overview
-
-    Leveraged NFL Next Gen Stats tracking data from the 2023 season to model post-throw player movement patterns (dx, dy) — predicting where receivers and defenders would be at the moment of pass arrival. The challenge required handling high-dimensional spatiotemporal data across thousands of plays.
-
-    ## Technical Approach
-
-    - Sourced and processed player tracking data at 10 frames-per-second for all passing plays in the 2023 NFL season
-    - Engineered pre-throw features: player velocity, acceleration, separation, route depth, and formation context
-    - Built and tuned **XGBoost** regression models to predict post-throw movement deltas (dx, dy) for each tracked player
-    - Generated animated play visualizations directly from the tracking data to illustrate predicted vs. actual outcomes
-    - Validated predictions using out-of-sample plays with MAE and spatial error metrics
+    - Competed in the 2026 NFL Data Analytics Bowl, predicting post-throw player movement using XGBoost on NFL Next Gen Stats tracking data.
+    - Led a team in the 2027 NFL Data Analytics Bowl evaluating NFL Combine tracking data to model player success in the league.
 
     ## Presentation
 
     - [NFL Big Data Bowl Submission Deck](/pdfs/NFLBDB.pptx) — Presentation outlining the geometric framework used to evaluate run-blocking efficiency and player movement prediction.
 
 - id: predicting-total-wins
-  title: "College Football Total Wins Prediction Model"
-  excerpt: "Season-level linear regression model using LASSO, VIF analysis, and AIC backward elimination to predict CFB team wins from efficiency metrics."
+  title: "Predicting Total Wins"
+  excerpt: "Built a season-level linear regression model using college football data (2004–2025) to predict total wins and evaluate whether elite teams can be identified statistically."
   date: 2025-12-12
   featured: false
   tags: [R, LASSO, Linear Regression, CFB]
@@ -270,29 +246,16 @@
       url: "https://jakeblumengarten.shinyapps.io/team_report_random/"
       icon: external
   body: |
-    A rigorous season-level prediction model spanning 20+ years of college football data, built to identify which offensive and defensive efficiency metrics are the strongest predictors of total wins — and to give users an interactive tool for exploring those relationships.
-
-    ## Overview
-
-    The model was designed not just to predict wins but to expose *which* metrics actually matter — separating noise statistics from genuine performance signal. The emphasis on principled feature selection (LASSO, VIF, AIC elimination) mirrors the methodological standards of applied econometrics.
+    Predicting Total Wins · Fall 2025
 
     ![Total Wins Prediction Model](/images/winsmodel.png)
 
-    ## Technical Approach
-
-    - Automated data ingestion, cleaning, and aggregation using the `cfbfastR` API in R, covering 2004–2025
-    - Applied **LASSO regression** for initial feature selection, shrinking noise predictors to zero
-    - Used **Variance Inflation Factors (VIF)** to diagnose and eliminate multicollinearity between correlated efficiency metrics
-    - Performed **AIC-based backward elimination** to arrive at a parsimonious, interpretable final model
-    - Deployed two interactive Shiny apps: a standalone wins predictor and a full team profile report
-
-    ## Key Finding
-
-    Offensive explosiveness (EPA per play) and defensive yards-per-play allowed are the two dominant predictors of total wins, with turnover margin serving as a meaningful secondary predictor. Traditional yardage totals add little predictive value once efficiency is controlled for.
+    - Built a season-level linear regression model using college football data (2004–2025) to predict total wins and evaluate whether elite teams can be identified statistically.
+    - Pulled, cleaned, and aggregated game and season data in R using cfbfastR, then selected predictors through LASSO, VIF, and AIC-based backward elimination.
 
 - id: coin-toss-strategy
-  title: "Coin Toss Strategy in College Football"
-  excerpt: "Statistical modeling project evaluating the strategic decision of whether to receive the opening kickoff using drive-level logistic regression."
+  title: "Coin Toss Analysis for Director of Football Logistics"
+  excerpt: "Analyzed opening-kickoff possession and scoring probability using multi-season CFB play-by-play data."
   date: 2025-06-12
   featured: false
   tags: [R, Logistic Regression, Shiny, CFB]
@@ -305,25 +268,11 @@
       url: "https://jakeblumengarten.shinyapps.io/final_report/"
       icon: external
   body: |
-    Evaluated the strategic decision of whether to receive the opening kickoff in college football — a question that sounds simple but has meaningful implications for drive efficiency, scoring probability, and game-planning.
-
-    ## Overview
-
-    Using multi-season play-by-play data from the `cfbfastR` package, this project modeled drive-level scoring probabilities as a function of initial possession conditions. The goal was to give coaching staff a data-backed framework for making coin toss decisions against specific opponents.
+    Coin Toss Analysis for Director of Football Logistics · Fall 2025
 
     ![Coin Toss Strategy](/images/cointoss.png)
 
-    ## Technical Approach
-
-    - Sourced and cleaned multi-season CFB play-by-play data in R using `cfbfastR`
-    - Built **drive-level logistic regression models** incorporating starting field position, opponent defensive efficiency, and game-situation variables
-    - Achieved **over 90% accuracy** in assessing scoring probabilities given initial possession conditions
-    - Generated interactive dashboard reports in R/Shiny for direct delivery to football staff
-    - Produced opponent-specific game prep reports (e.g., Florida vs. Alabama pre-game analysis)
-
-    ## Key Finding
-
-    Receiving the kickoff is not uniformly advantageous — opponent defensive efficiency and field position variance under different kicking conditions create meaningful edge cases where deferring is the statistically optimal choice.
+    - Analyzed opening-kickoff possession and scoring probability using multi-season CFB play-by-play data.
 
     ## Papers & Game Prep Reports
 

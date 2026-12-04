@@ -660,14 +660,15 @@ pre {
   }
 }
 
-// Large numbered circle marker — distinct from the small dots on the resume
+// Date pill marker on the spine — sized for text, not a cramped circle
 .pf-marker {
   position: absolute;
-  left: -2.65em;
-  top: 1.25em;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
+  left: -4.1em;
+  top: 1.35em;
+  min-width: 36px;
+  height: 22px;
+  padding: 0 0.6em;
+  border-radius: 11px;
   background: var(--global-bg-color);
   border: 2px solid var(--gator-blue);
   display: flex;
@@ -692,6 +693,7 @@ pre {
   font-weight: 800;
   color: var(--gator-blue);
   letter-spacing: -0.02em;
+  white-space: nowrap;
   transition: color 0.2s ease;
 
   .dark & {
@@ -887,7 +889,7 @@ pre {
 
 @media (max-width: 680px) {
   .pf-feed {
-    padding-left: 2.75em;
+    padding-left: 3.2em;
   }
 
   .pf-card {
@@ -895,9 +897,10 @@ pre {
   }
 
   .pf-marker {
-    width: 28px;
-    height: 28px;
-    left: -2.25em;
+    height: 20px;
+    min-width: 30px;
+    padding: 0 0.45em;
+    left: -3.5em;
     top: 1em;
   }
 

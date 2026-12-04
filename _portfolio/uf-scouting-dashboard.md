@@ -1,3 +1,0 @@
----
-project: uf-scouting-dashboard
----
