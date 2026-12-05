@@ -55,12 +55,6 @@ I'm a data analyst with UF Football, finishing an MA in Economics at the Univers
   <span class="skill-badge skill-badge--secondary">Logistic Regression</span>
 </div>
 
-### Core Areas of Focus
-
-* **Football Analytics:** Player evaluation trends, transfer portal tracking, game-situation analysis, opponent scouting automation.
-* **Econometric Modeling:** Predictor engineering, probability analysis, efficiency metric mapping.
-* **Machine Learning:** Route concept recognition, player prediction models, multi-source data fusion.
-
 ---
 
 <div class="contact-section" id="contact">
