@@ -165,9 +165,9 @@
     - Output feeds downstream scouting tools, including a scout watch-list and an interactive lineup view.
     - Every grade is traceable back to the inputs that produced it, with the rubric and weights documented for the staff who use it.
 
-    ![Distribution of analytics grades across all ten position boards](/images/grade_distribution.png)
+    ![Pooled grade distribution for every graded FBS and FCS player, with each conference's median marked](/images/grade_distribution.png)
 
-    *Every position is graded on its own rubric, then rescaled onto a common 0-100 board, which is why the distributions line up. Position codes and counts only - no team or player is identified.*
+    *All 12,790 graded FBS and FCS players on one distribution, with every conference's median marked against it. Conference medians span about seven points, a fraction of the spread inside any single conference. Conference names and counts only - no team or player is identified.*
 
     ## Methodology
 
