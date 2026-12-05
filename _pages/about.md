@@ -11,9 +11,9 @@ author_profile: true
   <span class="typewriter-text" data-phrases='["Sports Analytics", "Econometric Modeling", "Machine Learning", "Player Evaluation", "Transfer Portal Analysis"]'></span><span class="typewriter-cursor">|</span>
 </p>
 
-I am a data analyst at UF Football completing my Master of Arts in Economics at the University of Florida, specializing in econometrics and sports analytics.
+I build the analytics tools a college football staff uses during the week — opponent scouting reports, personnel and roster boards, player grading, and the tracking models underneath them.
 
-My unique perspective comes from blending hands-on football operations experience with advanced statistical modeling. I bridge the gap between complex data and actionable strategy — whether engineering player tracking models (Voronoi run-blocking, secondary coverage footprints), building integrated database & film-review tools, or automating opponent advance reports for coaching staff.
+I'm a data analyst with UF Football, finishing an MA in Economics at the University of Florida. The econometrics background is why the work starts with measurement: defining what a number actually means before anything gets built on top of it.
 
 <div class="stats-banner">
   <div class="stat-item">
