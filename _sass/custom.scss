@@ -236,19 +236,25 @@ a {
     }
   }
 
-  .author__urls-wrapper button {
-    background: var(--gator-blue);
-    color: #ffffff;
-    border: none;
-    border-radius: 6px;
-    font-size: 0.8rem;
-    font-weight: 600;
-    padding: 0.4em 1em;
-    cursor: pointer;
-    transition: background 0.15s ease;
+  // The theme hides .author__urls below $large and reveals it with a toggle
+  // button. That button is gone, so show the links inline at every width.
+  .author__urls-wrapper {
+    display: block;
+  }
 
-    &:hover {
-      background: var(--gator-orange);
+  .author__urls {
+    display: block;
+    position: relative;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    z-index: auto;
+
+    &:before,
+    &:after {
+      display: none;
     }
   }
 }
